@@ -1,2 +1,2 @@
 # ProjectJournal
-example journal for week 6
+Process Journal for Task 2 and Task 3. 
