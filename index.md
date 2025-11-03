@@ -85,20 +85,20 @@ In the future, the bracelet could be enhanced with aditional features:
 
 ## Project Implementation and Final Development
 
-# Week 9: Presentation and Planning
+* Week 9: Presentation and Planning
 
 In week 9, our group presented our project concept *** The Mood Bracelet *** to the class. This was one of the first major steps in our project, and we wanted to make sure our idea was clear and acheivable before moving on to implementation. I was bit nervous but also excited to share our concept and hear what our tutor thought. We received useful feedback and suggestions that helped us improve the idea and plan for the next stage. After the presentation, we discussed what materials and components might be needed and began preparing for the implementation phase. During this time, we communicated through emails to share ideas and plan our next steps. I learned that planning and early feedback are crucial to avoid major problems later and to ensure that all team memabers have a clear understanding of the project goals.
 
 ![Initial LED coding](images/Initialcode.png)
 
 
-# Week 10 - Break
+* Week 10 - Break
 
 It was our study break, so we didn't have aformal class. However, I used this time to review tutorials on pulse sensor integrationa nd lear more about how microcontrollers interpret heart rate data. Our group stayed in touch with eachother online to discuss about the project. 
 
 This week I learned that research during breaks can make hands-on sessions smoother.
 
-# Week 11 - ESP32 LED Testing
+* Week 11 - ESP32 LED Testing
 
 In Week 11, we focused on connecting the ESP32 to the LED strip and refining the code. We successfully programmed the LEDs to light up in a traffic light sequence - red to green - representing mood changes. It was really satisfying to see the lights respond as intended, as this was our first visible sign of progress.
 
@@ -109,7 +109,7 @@ This week I learned about the importance of combining coding logic with hardware
 ![ESP32 connected to LED strip showing red light](images/Red%20light.png)
 ![ESP32 connected to LED strip showing green light](images/Green%20light.png)
 
-# Week 12 - Transition to Micro:bit 
+* Week 12 - Transition to Micro:bit 
 
 In this week, we worked in the Engineering Project Laboratory to beign hands-on soldering and hardware setup. During that time, Toby suggested us to transitioned from ESP32 to BBC micro:bit V2, as it simplify coding and improve sensor compability, which was suitable for our demonstration. We spend our time soldeering the connections, attaching the sensor and testing the code on the micro:bit to read BPM data, but the reading were inconsistent and noisy. Despite our efforts to troubleshoot, we couldn't get the system to respond properly. We did work on the coding for the rest of the week but didn't get any success.
 
@@ -118,7 +118,7 @@ This week I learned how delicate pulse sensos can be, and that even small issues
 ![Soldering](images/soldering.png)
 ![Using flame in heat string](images/Flame.png)
 
-# Week 13 - Debugging
+* Week 13 - Debugging
 
 We continued troubleshooting the micro:bit and pulse sensor connection. And we realized we needed bit longer wires for our bracelet dsigned, so we asked Toby for the longer wires to allow more flexibility for the finger attachment. Me and Jade were soldering the new wires and connecting it to the micro:bit whereas Angie was working on fixing our code. 
 
@@ -126,7 +126,7 @@ After many attempts, we requested Toby to review the code, which was still givin
 
 This experience taught me how challenging sensor integration can be and how small hardware changes can affect readings. I also learned the importance of testing each change step-by-ste to identify where problems occur.
 
-# Week 14 - Final Implementation and Design
+* Week 14 - Final Implementation and Design
 
 This was the week Toby organised an extra lab session for our group to finalise the project. Using the updated code he shared by email, we tested the system again. Initially, the pulse reading were still noisy, so we replaced the pulse sensor, but problem continued. After further testing, we discovered that the one of the wire was bit loose. Once we fixed the wiring, the code finally started producing stable and accurate BPM readings.
 
@@ -139,19 +139,19 @@ This week was the most rewarding part of the project. This weeek, I learned how 
 
 ---
 
-# Refleection
+## Refleection
 
 Working on the Mood bracelet project taught me valuable lessons about teamwork, problem-solving, and technical persistence. Once of the main challenges was stabilizing the pulse sensor readings, which rewuired repeated testing, wiring adjustments, and code refinement. Although frustating at times, it strengthend my patience and attention to detail. Working on lab helped us to gain practical experience with soldering and hardware setup while learning how hardware and softeare interact. With guidance from Toby, I learned the importance of collaborationa dn communication in overcoming technical issues. Overall, this project enhanced my ability to apply creative thinking to technical problems and manage time effectively under pressure.
 
 ---
 
-# Conclusion
+## Conclusion
 
 The Mood Bracelet project was a experience that combined creativity, technical problem-solving, and teamwork. Despite the challenges, we successfuly developed a functioning prototypr that reflected pulse readings through the micro:bit. Seeing the prototype functioning successfully and displaying consistent pulse reading was incredibly rewarding. Overall, the project strengthened the confidence in combining hardware with software, along with the ability to collaborate and communicate effectively in a team setting. 
 
 ---
 
-# Appendix: Techinal tools Used
+## Appendix: Techinal tools Used
 
 * Microcontroller: BBC micro:bit V2
 * Sensor: Pulse Sensor for BPM reading
